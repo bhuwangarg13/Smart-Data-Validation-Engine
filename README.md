@@ -1,9 +1,9 @@
 ##  Features
-- ✅ Data validation (null, duplicates, type checks)
-- 📊 Anomaly detection (statistical + rule-based)
-- 🌐 REST API for validation services
-- 🧩 Modular and reusable architecture
-- 📈 SQL practice integration for analytics
+- Data validation (null, duplicates, type checks)
+-  Anomaly detection (statistical + rule-based)
+-  REST API for validation services
+-  Modular and reusable architecture
+-  SQL practice integration for analytics
 
 ---
 
